@@ -1,0 +1,6 @@
+/* Ajustes de DJ Videos sobre app.css. */
+body.raiz header.barra { display: flex; padding-top: calc(6px + env(safe-area-inset-top, 0px)); padding-bottom: 6px; }
+header.barra .marca { display: flex; }
+header.barra .salir:not([hidden]) { display: block; }
+input[type="file"] { width: 100%; min-width: 0; font: inherit; color: var(--muted); }
+input[type="file"]::file-selector-button { min-height: var(--toque); margin-right: 12px; padding: 0 16px; border: 1px solid var(--line); border-radius: var(--radio-c); background: var(--surface2); color: var(--ink); font: inherit; }
